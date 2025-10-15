@@ -296,29 +296,56 @@ footer {
 
     .icon-container {
             display: inline-block;
-            padding: 8px;
+            padding: 1px;
             border-radius: 50%;
             transition: background-color 0.3s ease;
         }
 
         .icon-container:hover {
             background-color: #d1d7db; /* Color de fondo cuando se hace hover */
+            
         }
 
 
 
 /* Responsive */
 @media (max-width: 768px) {
-    .grid-section {
+    .navbar {
         grid-template-columns: 1fr;
-    }
-
-    .nav-links {
-        display: none;
+        text-align: center;
     }
 
     .nav-actions {
         flex-direction: column;
-        gap: 0.5rem;
+        gap: 1rem;
     }
+
+    .grid-section {
+        grid-template-columns: 1fr;
+    }
+
+    .grid-text, .grid-image {
+        margin-bottom: 2em;
+    }
+
+    .btn-light, .btn-light1 {
+        font-size: 1rem;
+        padding: 8px 16px;
+    }
+
+    footer .superior {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .inferior div ul {
+    display: none;
+}
+
+.contact_btn {
+    display: none;
+}
+
+
+
 }
